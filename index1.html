@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Diabetes Prediction</title>
+  </head>
+  <body>
+    <h1>Simple Diabetes Prediction</h1>
+    <form method="POST">
+      <label for="Age">Age:</label>
+      <input type="number" id="Age" name="Age" step="1" required /><br /><br />
+
+      <label for="BMI">BMI:</label>
+      <input
+        type="number"
+        id="BMI"
+        name="BMI"
+        step="0.1"
+        required /><br /><br />
+
+      <label for="Glucose">Glucose Level:</label>
+      <input
+        type="number"
+        id="Glucose"
+        name="Glucose"
+        step="0.1"
+        required /><br /><br />
+
+      <label for="Gender">Gender:</label>
+      <select id="Gender" name="Gender" required>
+        <option value="Male">Male</option>
+        <option value="Female">Female</option></select
+      ><br /><br />
+
+      <label for="Smoker">Smoker:</label>
+      <select id="Smoker" name="Smoker" required>
+        <option value="Yes">Yes</option>
+        <option value="No">No</option></select
+      ><br /><br />
+
+      <label for="FamilyHistory">Family History:</label>
+      <select id="FamilyHistory" name="FamilyHistory" required>
+        <option value="Yes">Yes</option>
+        <option value="No">No</option></select
+      ><br /><br />
+
+      <input type="submit" value="Predict" />
+    </form>
+
+    {% if result %}
+    <h3>Prediction: {{ result }}</h3>
+    {% endif %}
+  </body>
+</html>
